@@ -1,0 +1,20 @@
+Index: src/main/java/com/memex/jarvi/Services/memory/MemoryPromptFormatter.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/memex/jarvi/Services/memory/MemoryPromptFormatter.java b/src/main/java/com/memex/jarvi/Services/memory/MemoryPromptFormatter.java
+--- a/src/main/java/com/memex/jarvi/Services/memory/MemoryPromptFormatter.java
++++ b/src/main/java/com/memex/jarvi/Services/memory/MemoryPromptFormatter.java
+@@ -1,9 +1,11 @@
+ package com.memex.jarvi.Services.memory;
+ 
+ import com.memex.jarvi.Entities.Memory;
++import org.springframework.stereotype.Service;
+ 
+ import java.util.List;
+ 
++@Service
+ public class MemoryPromptFormatter {
+     public String format(List<Memory> memories) {
+ 
