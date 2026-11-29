@@ -58,7 +58,7 @@ public class VectorStoreConfig {
 
     @Bean
     public VectorStore documentVectorStore(
-            @Qualifier("ollamaEmbeddingModel")
+
             EmbeddingModel embeddingModel) {
 
         return PineconeVectorStore.builder(embeddingModel)
@@ -70,7 +70,7 @@ public class VectorStoreConfig {
 
     @Bean
     public VectorStore memoryVectorStore(
-            @Qualifier("ollamaEmbeddingModel")
+
             EmbeddingModel embeddingModel) {
 
         return PineconeVectorStore.builder(embeddingModel)

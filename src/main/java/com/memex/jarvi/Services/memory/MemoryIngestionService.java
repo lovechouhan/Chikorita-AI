@@ -219,9 +219,10 @@ public class MemoryIngestionService {
 
     private void deleteVectorByMemoryId(Long memoryId) {
         memoryVectorStore.delete(
-                new FilterExpressionBuilder()
-                        .eq("memoryId", memoryId.toString())
-                        .build()
+//                {new FilterExpressionBuilder()
+//                        .eq("memoryId", memoryId.toString())
+//                        .build()}  // for  CHROMA DB
+                List.of(memoryId.toString())
         );
     }
 }
